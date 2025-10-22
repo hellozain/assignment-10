@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cards</title>
+  <style>
+    body {
+      background-color: #f2f4f8;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .card-container {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      max-width: 1000px;
+    }
+
+    .card {
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      width: 300px;
+    }
+
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: bold;
+      color: #fff;
+      margin: 10px 0;
+    }
+
+    .tag.tech { background-color: #00bcd4; }
+    .tag.popular { background-color: #6c63ff; }
+    .tag.design { background-color: #ff4081; }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      margin: 10px 0;
+      font-size: 18px;
+    }
+
+    .card-content p {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 15px;
+    }
+
+    .author {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .author img {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+    }
+
+    .author span {
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card-container">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=600&q=60" alt="Car">
+      <div class="card-content">
+        <span class="tag tech">TECHNOLOGY</span>
+        <h3>Why is the Tesla Cybertruck designed the way it is?</h3>
+        <p>An exploration into the truck's polarising design</p>
+        <div class="author">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Author">
+          <span>July Dec</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=600&q=60" alt="Hot Air Balloons">
+      <div class="card-content">
+        <span class="tag popular">POPULAR</span>
+        <h3>How to Keep Going When You Don't Know What's Next</h3>
+        <p>The future can be scary, but there are ways to deal with that fear.</p>
+        <div class="author">
+          <img src="https://randomuser.me/api/portraits/men/41.jpg" alt="Author">
+          <span>Eyup Umaz <br> Yesterday </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1473187983305-f615310e7daa?auto=format&fit=crop&w=600&q=60" alt="City Design">
+      <div class="card-content">
+        <span class="tag design">DESIGN</span>
+        <h3>10 Rules of Dashboard Design</h3>
+        <p>Dashboard Design Guidelines</p>
+        <div class="author">
+          <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Author">
+          <span>Carrie Brewer <br> 1w ago</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
